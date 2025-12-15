@@ -1,0 +1,9 @@
+pytest
+jupyter
+requests
+psycopg2-binary
+SQLAlchemy
+alembic
+python-dotenv
+apscheduler
+pandas
